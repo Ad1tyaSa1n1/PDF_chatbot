@@ -1,6 +1,6 @@
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-pdf_path = "Aditya_Saini_Resume.pdf"
+pdf_path = "sample.pdf"
 # Loading PDF
 loader = PyPDFLoader(pdf_path)
 documents = loader.load()
