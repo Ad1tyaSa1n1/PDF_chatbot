@@ -1,6 +1,6 @@
 import pymupdf
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-pdf_path = "Aditya_Saini_Resume.pdf"
+pdf_path = "sample.pdf"
 document = pymupdf.open(pdf_path)
 text = ""
 for page in document:
