@@ -3,7 +3,7 @@ from langchain_chroma import Chroma
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 #PDF Load
-loader = PyPDFLoader("Aditya_Saini_Resume.pdf")
+loader = PyPDFLoader("sample.pdf")
 documents= loader.load()
 print("Pages Loaded:",len(documents))
 #Chunk Splitter
