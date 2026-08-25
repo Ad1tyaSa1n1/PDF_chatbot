@@ -403,6 +403,3 @@ The core PDF extraction and text chunking pipeline has been implemented. Local e
 👨‍💻 Author
 
 Aditya Saini
-
-Computer Science Undergraduate
-SRM University
